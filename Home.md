@@ -13,5 +13,5 @@ Unlike the _ledgersmb_ package in [Debian](https://tracker.debian.org/pkg/ledger
 * _upstream-1.5.x_ - Where the archives for LedgerSMB 1.5 are imported
 * _upstream-1.4.x_ - Where the archives for LedgerSMB 1.4 are imported
 
-* _pristine-tar_ - Where the pristine-tar information for the imported LedgerSMB archive are saved.
+* _pristine-tar_ - Where the pristine-tar information for the imported LedgerSMB archives are saved.
 
