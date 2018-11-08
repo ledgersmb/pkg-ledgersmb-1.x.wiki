@@ -1,7 +1,7 @@
 Welcome to the pkg-ledgersmb-1.x wiki!
 
 This is the Debian packaging repository for the ledgersmb-1.x packages where "1.x" is the LedgerSMB version, leading to package names like _ledgersmb-1.5_ for the LedgersSMB 1.5.x series or _ledgersmb-1.6_ for the LedgerSMB 1.6.x series.
-Unlike the _ledgersmb_ package in [Debian](https://tracker.debian.org/pkg/ledgersmb) and [Ubuntu](https://launchpad.net/ubuntu/+source/ledgersmb), which use the OS Dojo packages, the ledgersmb-1.x packages use the Dojo code that are included in their archives.
+Unlike the _ledgersmb_ package in [Debian](https://tracker.debian.org/pkg/ledgersmb) and [Ubuntu](https://launchpad.net/ubuntu/+source/ledgersmb), which use the OS Dojo packages, the ledgersmb-1.x packages use the Dojo code that is included in their archives.
 
 ### Repository branches
 
